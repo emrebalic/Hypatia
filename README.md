@@ -17,12 +17,18 @@ medical or mental-health advice.
 
 ## Screenshots
 
-Screenshots live in `docs/screenshots/` (placeholders until the demo video is
-recorded):
+Workspace on the seeded demo debate: transcript rail, argument map and philosopher panel.
 
-- `docs/screenshots/argument-map.png` — argument map with fallacy badges.
-- `docs/screenshots/philosopher-panel.png` — philosopher verdict with
-  clickable node references.
+![Hypatia workspace](docs/screenshots/workspace.png)
+
+Argument map: premises and rebuttals flow into the conclusion, each card shows its verifier status, and the
+flagged rebuttal carries a "Fallacy: Straw man" badge.
+
+![Argument map with a fallacy badge](docs/screenshots/argument-map.png)
+
+| Load a debate | The Library |
+|---|---|
+| ![Intake screen](docs/screenshots/intake.png) | ![Philosophers library](docs/screenshots/library.png) |
 
 ## Architecture
 
